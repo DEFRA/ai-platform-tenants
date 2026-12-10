@@ -1,5 +1,7 @@
 # ai-platform-tenants
 
+Always follow the Defra standards and the skills in the [ai-platform-agents skills folder](https://github.com/DEFRA/ai-platform-agents/tree/main/.github/skills) (`aip-defra-standards`, `aip-build-gitops`). This file holds repo facts and repo-specific procedure; it adds no style, testing or review standards of its own, and any local requirement here is subordinate to them. Where it conflicts with a Defra standard or those skills, the standard wins and the conflict is raised as a divergence to fix.
+
 Machine-written GitOps state: one team file per team per environment, at `environments/{env}/{slug}.json`. The Portal API writes team files through `submit.yml`; a merge applies the team. From the infra release that adds the research tier (ai-platform-infra#18), one file is platform-owned: `environments/{env}/research.json`. Contract: `docs/gitops-contract.md` in `ai-platform-infra`.
 
 ## Review first
